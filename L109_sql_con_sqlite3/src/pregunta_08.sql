@@ -25,3 +25,7 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+WITH expanded AS (
+    SELECT *, SUBSTR(c23, 1, 4) AS YEAR FROM tbl2
+) 
+SELECT YEAR, AVG(c21) FROM expanded GROUP BY YEAR;

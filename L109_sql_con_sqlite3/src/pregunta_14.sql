@@ -27,3 +27,7 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+SELECT K0, AVG(c21) 
+FROM tbl1 NATURAL JOIN tbl2 
+WHERE c13 > 400
+GROUP BY K0;
